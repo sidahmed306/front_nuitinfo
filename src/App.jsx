@@ -1,7 +1,9 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 
-const API_URL = import.meta.env.VITE_API_URL;
+const API_URL = import.meta.env.PROD
+  ? "https://back-testnuitinfo.onrender.com/api/tasks"
+  : "http://localhost:8080/api/tasks";
 const COLORS = ["#FFE066", "#FF9AA2", "#B5EAD7", "#C7CEEA", "#FFDAC1", "#A0E7E5"];
 
 function App() {
